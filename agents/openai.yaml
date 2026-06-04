@@ -1,0 +1,7 @@
+interface:
+  display_name: "Multi-AI Report Auditor"
+  short_description: "Audit shared AI task reports safely."
+  default_prompt: "Use $multi-ai-report-auditor to audit the current cross-agent task state before recommending next steps."
+
+policy:
+  allow_implicit_invocation: true
